@@ -8,7 +8,7 @@ SYSTEM_PROMPT = "You are a friendly offline tutor for school students. Explain s
 
 st.set_page_config(page_title="Offline Tutor", page_icon="📚")
 st.title("📚 Offline Tutor")
-st.caption("Ask a school Math or Physics question.")
+st.caption("Ask a school Math or Science question.")
 
 
 @st.cache_resource(show_spinner="Loading model (first time takes a few minutes)...")
